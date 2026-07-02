@@ -16,8 +16,10 @@ class _HomescreenState extends State<Homescreen> {
 
   final Color themeColor = Colors.orange;
 
- //git push isn't allowing to push api key/secret to github. but it worked.
-  final String apiKey = '';
+  //git push isn't allowing to push api key/secret to github.but it worked
+
+  final String apiKey =
+      '';
 
   final List<Map<String, String>> messages = [
     {
@@ -29,7 +31,7 @@ class _HomescreenState extends State<Homescreen> {
   ];
 
   final String systemPrompt = """
-      You are FridgeForage AI, a specialized Reverse Recipe Finder and Leftover Cooking Coach designed for college students.
+      You are Cookify AI, a specialized Reverse Recipe Finder and Leftover Cooking Coach designed for college students.
 
       Your job:
           - Take whatever random list of ingredients the user provides and create a single, practical recipe.
